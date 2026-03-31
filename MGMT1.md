@@ -2,7 +2,7 @@
 
 Table of contents:
 1. [Initial Config](https://github.com/Lillian-Griffiths/SYS-265-Final/wiki/MGMT1/_edit#initial-configuration)
-2. [Server configuration] (https://github.com/Lillian-Griffiths/SYS-265-Final/wiki/MGMT1/_edit#server-configuration0
+2. [Server configuration](https://github.com/Lillian-Griffiths/SYS-265-Final/wiki/MGMT1/_edit#server-configuration0)
 
 ## Initial Configuration:
 The Network Configuration:
