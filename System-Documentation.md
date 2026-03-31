@@ -1,5 +1,4 @@
 <body>
-
 System | OS | Description | IP | Hostname | Notes
 -- | -- | -- | -- | -- | --
 [[ FW1 ]] | PFSense | Firewall between SYS265-WAN and Group-LAN | 172.16.1.2 | fw01-lake | Notes
@@ -11,5 +10,14 @@ System | OS | Description | IP | Hostname | Notes
 [[ MGMT2 ]] | Ubuntu | Description | 172.16.1.15 | mgmt02-lake | Ansible/Network Management
 [[ DFS1 ]], [[ DFS2 ]] | Server 2019 Core | Description | 172.16.1.16;17 | dfs01;02-lake | Distributed File System that Stores Domain User Profiles & Desktop
 [[ Util ]] | RockyOS | Description | 172.16.1.18 | util01-lake | Domain Joined
-
 </body>
+
+Semicolon (;) indicates or, where the lower IP or Hostname goes to the lower-numbered machine
+
+Basic Networking
+<body>
+Setting | Value
+-- | --
+Default Gateway | 172.16.1.2
+Subnet Mask | 255.255.255./24
+DNS | 
