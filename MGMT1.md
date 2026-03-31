@@ -21,6 +21,7 @@ Under settings, I changed MGMT hostname:
 
 ## Server Configuration:
 To add the required roles and features I went to Server management - Tools - Server Manager. The following features were added:
+
 <img width="498" height="434" alt="image" src="https://github.com/user-attachments/assets/7106c575-f112-464c-9ca1-636dd4a7c458" />
 
 ## Domain Users
