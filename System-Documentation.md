@@ -26,6 +26,6 @@ Setting | Value
 -- | --
 Default Gateway | 172.16.1.2
 Subnet Mask | 255.255.255.0/24
-DNS
+DNS | 127.16.1.12
 
 </body>
