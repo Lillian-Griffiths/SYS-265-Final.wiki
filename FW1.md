@@ -60,3 +60,12 @@
 ## Checkup
 
 You should now be able to ping google.com from WKS01
+
+## Forward Variables
+
+Gateway: 172.16.1.2
+Temporary DNS: 172.16.1.2
+Subnet Mask: 255.255.255.0 (/24)
+
+FW01 IP: 172.16.1.2
+WKS01 IP: 172.16.1.100
