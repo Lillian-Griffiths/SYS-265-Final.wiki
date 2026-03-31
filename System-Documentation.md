@@ -1,7 +1,7 @@
 
 <body>
 
-System | Description | Notes
+System | OS | Description | IP | Hostname | Notes
 -- | -- | --
 [[ FW1 ]] | PFSense Firewall between SYS265-WAN and GROUP-LAN | WAN on 10.0.17.112 LAN on 172.16.1.2 WAN Assignments
 [[ Docker ]] | Ubuntu | 172.16.1.5 Docker Dockerized CMS
