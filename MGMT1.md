@@ -21,6 +21,7 @@ Using Active Directory Users and Computers (under Computer Management), I create
 lake.monster (domain named user)
 lake.monster-adm
 I added -adm account to the Domain Admins group
+
 <img width="355" height="35" alt="image" src="https://github.com/user-attachments/assets/026b71a7-da26-4199-8873-1b422ce6cfd8" />
 
 
