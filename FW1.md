@@ -7,7 +7,7 @@
 3. Open WKS01 and set your IP, Gateway, and DNS
 4. Go to the web interface for FW01
 5. Go through the setup wizard
-6. Turn on DNS resolving (Just hit save)
+6. Set up DNS resolving
 
 ## Steps
 
