@@ -24,4 +24,10 @@ I added -adm account to the Domain Admins group
 
 <img width="355" height="35" alt="image" src="https://github.com/user-attachments/assets/026b71a7-da26-4199-8873-1b422ce6cfd8" />
 
+### DNS
+Create a Reverse Lookup Zone for the 172. network
+
+Create an A record and PTR record for fw01-yourname
+
+Manually add the PTR records for ad01 and mgmt01. Your PTR records should look similar to this:
 
