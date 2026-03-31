@@ -12,4 +12,8 @@ The IP and Gateway are configured via the following commands:
 
 The DNS server is configured via SConfig, by selecting option 8 to modify DNS servers.
 
+## Domain Configuration:
+`Domain Name: lake.local`  
+
+
 
