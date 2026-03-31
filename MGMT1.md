@@ -15,3 +15,12 @@ Under settings I changed MGMT hostname:
 To add the required roles and features I went to Server management - Tools - Server Manager. The following features were added:
 <img width="498" height="434" alt="image" src="https://github.com/user-attachments/assets/7106c575-f112-464c-9ca1-636dd4a7c458" />
 
+## Domain Users
+Domain Users
+Using Active Directory Users and Computers (under Computer Management), I created the following domain named users:
+lake.monster (domain named user)
+lake.monster-adm
+I added -adm account to the Domain Admins group
+<img width="355" height="35" alt="image" src="https://github.com/user-attachments/assets/026b71a7-da26-4199-8873-1b422ce6cfd8" />
+
+
