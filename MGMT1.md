@@ -7,4 +7,4 @@ Network Configuration:
 After a successful ping to the firewall I was able to set up the server.
 
 Server Configuration:
-
+To add the required roles and features I went to Server management - Tools - Server Manager. 
