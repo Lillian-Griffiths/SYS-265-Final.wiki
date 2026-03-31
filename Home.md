@@ -1,5 +1,5 @@
 ## SYS-265-Final wiki!
-- Lillian Griffins
+- Lillian Griffiths
 - Elizabeth Mayo
 - Trevor Nugent
 
