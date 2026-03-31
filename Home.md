@@ -1,6 +1,6 @@
 ## SYS-265-Final wiki!
-Lillian Griffins
-Elizabeth Mayo
+- Lillian Griffins
+- Elizabeth Mayo
 
 ***
 
