@@ -1,12 +1,13 @@
 ## SYS-265-Final wiki!
 - Lillian Griffins
 - Elizabeth Mayo
+- Trevor Nugent
 
 ***
 
 ## [[ Milestone One  ]]
-  [[ System Documentation ]]
+[[ System Documentation ]]
  
- [[ RVTM ]]
+[[ RVTM ]]
 
-  [[ Network Documentation ]]
+[[ Network Documentation ]]
