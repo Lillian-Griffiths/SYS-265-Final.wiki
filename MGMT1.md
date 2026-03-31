@@ -3,11 +3,15 @@
 ## Initial Configuration:
 The Network Configuration:
 
-In settings I searched network connections,  then clicked ethernet -> properties -> and finally ipv4.
+In settings:
+1. Search network connections 
+2. Click Ethernet 
+3. properties
+4. Finally ipv4.
 
 <img width="341" height="396" alt="image" src="https://github.com/user-attachments/assets/9398e130-86f8-4a8d-b837-d36a88ce475e" />
 
-Under settings I changed MGMT hostname:
+Under settings, I changed MGMT hostname:
 <img width="570" height="258" alt="image" src="https://github.com/user-attachments/assets/76552b14-669a-487f-b285-e2d420e2caa1" />
 
 
