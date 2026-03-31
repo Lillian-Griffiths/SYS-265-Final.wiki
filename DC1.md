@@ -1,7 +1,11 @@
 # DC01
 
-## Initial Configuration:
-IP Address | 172.16.1.12/24
+## Network Configuration:
+IP Address: 172.16.1.12  
+Default Gateway: 172.16.1.2  
+DNS: 172.16.1.2  
 
-DNS | 172.16.1.2
+The IP and Gateway are configured via the following commands:  
+`Remove-NetIPAddress -InterfaceAlias Ethernet -confirm:$False`  
 
+`New-NetIPAddress -InterfaceAlias Ethernet -IPAddress 172.16.1.12 -PrefixLength 24 -DefaultGateway 172.16.1.2`
