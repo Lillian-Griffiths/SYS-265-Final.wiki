@@ -1,3 +1,3 @@
 # MGMT01
 
-![Example](Extras/Images/proxFW01Default.png)
+![Example](Extras/Screenshots/proxFW01Default.png)
