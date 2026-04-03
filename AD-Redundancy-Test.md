@@ -1,4 +1,4 @@
-## Test 1  
+## Test 1  - Redundant ADDS and DNS
 
 To test redundant ADDS services, follow the steps below:  
 1. Turn off DC1, and attempt to log into a domain joined machine. The expected result is that the login will be successful.  
