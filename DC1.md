@@ -23,4 +23,6 @@ To create the domain, run the following commands:
  
 `Install-ADDSForest -lake.local`  
 
-These commands create the domain and make DC1 the domain controller. DC2 can then be joined to the domain via SConfig option 1. Next, MGMT01 is added to the domain and used to configure DC2 via the Server Manager GUI. Via MGMT01, install the ADDS feature on DC02, and then select the option to promote it to domain controller in an existing domain. Once promotion completes and the data is replicated from DC1, redundant ADDS and DNS services are active, and other hosts can be added to the domain.
+These commands create the domain and make DC1 the domain controller. DC2 can then be joined to the domain via SConfig option 1.  
+Next, MGMT01 is added to the domain and used to configure DC2 via the Server Manager GUI. Via MGMT01, install the ADDS feature on DC02, and then select the option to promote it to domain controller in an existing domain.  
+Once promotion completes and the data is replicated from DC1, redundant ADDS and DNS services are active, and other hosts can be added to the domain.
