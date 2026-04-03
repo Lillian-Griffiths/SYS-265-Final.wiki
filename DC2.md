@@ -4,7 +4,7 @@
 `IP Address: 172.16.1.13`  
 `Default Gateway: 172.16.1.2`  
 `DNS 1: 172.16.1.12`  
-`DNS 1: 172.0.0.1`  
+`DNS 1: 172.16.1.2`  
 
 The IP and Gateway are configured via the following commands:  
 `Remove-NetIPAddress -InterfaceAlias Ethernet -confirm:$False`  
