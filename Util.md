@@ -10,7 +10,7 @@
 
 1. Edit your netplan  
 `sudo vi /etc/netplan/00-installer-config.yaml`
-2. Set it to the proper settings  
+2. Set it to the proper settings, using .18 as your address in this case  
 ```yaml
 renderer: networkd
 ethernets:
