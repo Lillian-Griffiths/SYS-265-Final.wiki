@@ -1,7 +1,8 @@
 # MGMT2
 
 1. Connect to the LAN
-2. Run sudo nano /etc/netplan/00-installer-config.yaml to open the network configuration
+2. Run 'sudo nano /etc/netplan/00-installer-config.yaml' to open the network configuration
 <img width="288" height="250" alt="image" src="https://github.com/user-attachments/assets/f0b0daff-9b58-467f-9b7a-893a27aa8f3e" />
+
 3. Run `sudo netplan apply` 
 > If you have permission issues run `sudo chmod 600 /etc/netplan/00-installer-config.yaml`
