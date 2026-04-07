@@ -19,3 +19,8 @@ To configure DHCP:
 <img width="417" height="336" alt="{96595AF8-FA71-4CE3-B5F6-71D06177F272}" src="https://github.com/user-attachments/assets/f895169b-ca93-4f78-825c-eb2b7a1c8969" />
 
 4. `systemctl restart isc-dhcp-server`
+
+## New user:
+
+1. Sudo adduser deployer
+2. Sudo adduser deployer sudo
