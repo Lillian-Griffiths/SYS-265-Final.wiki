@@ -19,3 +19,11 @@
 8. Create the directory /etc/sudoers.d/sys265 
 
 9. Add users lake and deployer
+
+
+## RSA Keyshare
+1. ssh-keygen
+
+2. 
+<img width="629" height="151" alt="image" src="https://github.com/user-attachments/assets/cb6713e0-62b6-4590-84c1-76130d9c974f" />
+
