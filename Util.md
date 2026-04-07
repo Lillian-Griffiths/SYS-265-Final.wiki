@@ -36,7 +36,7 @@ version: 2
 
 ## Checkup 
 
-Realm List should show you are joined to lake.local
+`realm list` should show you are joined to lake.local
 
 ## Forward Variables
 
