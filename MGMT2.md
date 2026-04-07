@@ -10,3 +10,6 @@
 4. To change the hostname `sudo nano /etc/hostname` confirm with sudo hostname
 
 5. Run `sudo nano /etc/cloud/cloud.cfg` and change the preserve_hostname setting to true.
+
+6. then change the loopback address `sudo nano /etc/hosts `
+<img width="399" height="41" alt="image" src="https://github.com/user-attachments/assets/2a0a2eab-56a4-4e9e-baf0-d6e374bb6f78" />
