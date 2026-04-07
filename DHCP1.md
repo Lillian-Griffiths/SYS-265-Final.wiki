@@ -16,6 +16,6 @@ To configure DHCP:
 2. Modify `/etc/default/isc-dhcp-server` to include ens18 as the ipv4 adapter  
 3. Modify `/etc/dhcp/dhcpd.conf` to include the following:  
 
-<img width="387" height="130" alt="{30A2995E-99F5-405A-838F-3B7419E344E3}" src="https://github.com/user-attachments/assets/68f008fc-2c48-40c6-82ea-9f1fe094ba75" />  
+<img width="417" height="336" alt="{96595AF8-FA71-4CE3-B5F6-71D06177F272}" src="https://github.com/user-attachments/assets/f895169b-ca93-4f78-825c-eb2b7a1c8969" />
 
 4. `systemctl restart isc-dhcp-server`
