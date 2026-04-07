@@ -1,0 +1,4 @@
+# DHCP-02
+To configure the network settings, edit `/etc/netplan/00-installer-config.yaml`
+
+<img width="205" height="243" alt="{2391A4D1-9090-4789-B917-4D401BFD4F89}" src="https://github.com/user-attachments/assets/ec39f707-c6c7-4a1a-a55f-0b153f92430c" />
