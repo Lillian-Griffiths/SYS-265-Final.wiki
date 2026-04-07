@@ -22,5 +22,10 @@ To configure DHCP:
 
 ## New user:
 
-1. Sudo adduser deployer
-2. Sudo adduser deployer sudo
+1. `Sudo adduser deployer`
+2. `Sudo adduser deployer sudo`
+
+## SSH
+1. `sudo apt update && sudo apt install openssh-server -y`
+2. `sudo systemctl start ssh`
+3. 'sudo systemctl enable ssh'
