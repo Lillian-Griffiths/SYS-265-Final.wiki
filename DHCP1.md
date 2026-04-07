@@ -33,4 +33,5 @@ To configure DHCP:
 ## Ansible
 1. `sudo apt install ansible`
 2. `nano /etc/sudoers.d/sys265`
+<img width="716" height="137" alt="image" src="https://github.com/user-attachments/assets/b12ad342-f038-460c-85e6-0cb4b3aa689e" />
 
