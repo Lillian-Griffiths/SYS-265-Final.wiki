@@ -1,4 +1,4 @@
-# UTIL Configuration: Milestone 2
+# Util Configuration: Milestone 2
 
 ## Overview
 
@@ -40,4 +40,4 @@ version: 2
 
 ## Forward Variables
 
-UTIL IP: 172.16.1.18
+Util IP: 172.16.1.18
