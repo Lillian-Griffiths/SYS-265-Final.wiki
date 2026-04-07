@@ -28,4 +28,4 @@ To configure DHCP:
 ## SSH
 1. `sudo apt update && sudo apt install openssh-server -y`
 2. `sudo systemctl start ssh`
-3. 'sudo systemctl enable ssh'
+3. `sudo systemctl enable ssh`
