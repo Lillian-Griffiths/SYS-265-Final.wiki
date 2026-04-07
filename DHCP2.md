@@ -13,3 +13,9 @@ To configure the network settings, edit `/etc/netplan/00-installer-config.yaml`
 ## Ansible installation
 ` sudo apt update
 sudo apt install -y ansible `
+
+
+## Ansible keyshare
+
+<img width="402" height="106" alt="image" src="https://github.com/user-attachments/assets/c307240b-353e-4a54-99fd-bc4bee0fc467" />
+
