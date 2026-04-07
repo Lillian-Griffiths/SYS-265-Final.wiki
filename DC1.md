@@ -1,4 +1,27 @@
-# DC01
+# DC01 Configuration: Milestone 1
+
+## Prerequisites
+
+- FW01 set up
+
+## Overview
+
+1. Set up networking
+2. Create domain
+
+## Steps
+
+## Checkup
+
+## Forward Variables
+
+
+
+
+
+
+
+
 
 ## Network Configuration:
 `IP Address: 172.16.1.12`  
