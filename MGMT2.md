@@ -12,4 +12,6 @@
 5. Run `sudo nano /etc/cloud/cloud.cfg` and change the preserve_hostname setting to true.
 
 6. then change the loopback address `sudo nano /etc/hosts `
+
+7. Install ansible `sudo apt install ansible sshpass python3-paramiko`
 <img width="399" height="41" alt="image" src="https://github.com/user-attachments/assets/2a0a2eab-56a4-4e9e-baf0-d6e374bb6f78" />
