@@ -1,16 +1,34 @@
+# Milestones
+
+[Milestone 1](#wks-configuration-milestone-1)  
+[Milestone 2](#wks-configuration-milestone-2)  
+[Milestone 3](#wks-configuration-milestone-3) 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
 # WKS Configuration: Milestone 1
 
-## Prerequisites
+### Prerequisites
 
 - FW01 set up
 - Domain available
 
-## Overview
+<br>
+<br>
+
+### Overview
 
 1. Set up networking (No DHCP yet)
 2. Join the Domain
 
-## Steps
+<br>
+<br>
+
+### Steps
 
 1. Set the Network Device bridge to your LAN
 2. Start it, open the console, and wait for the home screen to be displayed
@@ -27,24 +45,51 @@ Preferred DNS: 172.16.1.2
 7. Go to System > About > Device Specifications > Domain or workgroup > Computer name > Change
 8. Enter the domain, lake.local, into 'Member of: Domain:' and follow as prompted
 
-## Checkup
+<br>
+<br>
+
+### Checkup
 
 You should now be able to log in to domain accounts
 
-## Forward Variables
+<br>
+<br>
 
-WKS01 IP: 172.16.1.100
-WKS02 IP: 172.16.1.101
+### Forward Variables
+
+WKS01 IP: 172.16.1.100  
+WKS02 IP: 172.16.1.101  
+
+<br>
+<br>
+<br>
+<br>
+<br>
 
 # WKS Configuration: Milestone 2
 
-## Prerequisites
+### Prerequisites
 
 - Milestone 1 complete
 - DHCP available
 
-## Overview
+<br>
+<br>
 
-## Steps
+### Overview
 
-## Forward Variables
+<br>
+<br>
+
+### Steps
+
+<br>
+<br>
+
+### Forward Variables
+
+<br>
+<br>
+<br>
+<br>
+<br>
