@@ -10,7 +10,7 @@ System | OS | Description | IP | Hostname | Notes
 [W1](https://github.com/Lillian-Griffiths/SYS-265-Final/wiki/W2),[[ W2 ]] | Windows 10 | Description | 172.16.1.100;101 | wks01;02-lake | DHCP Client Domain Joined .100-.150
 [[ MGMT2 ]] | Ubuntu | Description | 172.16.1.15 | mgmt02-lake | Ansible/Network Management
 [[ DFS1 ]], [[ DFS2 ]] | Server 2019 Core | Description | 172.16.1.16;17 | dfs01;02-lake | Distributed File System that Stores Domain User Profiles & Desktop
-[[ Util ]] | RockyOS | Description | 172.16.1.18 | util01-lake | Domain Joined
+[[ Util ]] | Ubuntu | Description | 172.16.1.18 | util01-lake | Domain Joined
 
 </body>
 
