@@ -11,7 +11,7 @@
 1. Edit your netplan  
 `sudo vi /etc/netplan/00-installer-config.yaml`
 2. Set it to the proper settings  
-```
+```yaml
 renderer: networkd
 ethernets:
   ens18:
