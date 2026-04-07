@@ -29,3 +29,8 @@ To configure DHCP:
 1. `sudo apt update && sudo apt install openssh-server -y`
 2. `sudo systemctl start ssh`
 3. `sudo systemctl enable ssh`
+
+## Ansible
+1. `sudo apt install ansible`
+2. `nano /etc/sudoers.d/sys265`
+
