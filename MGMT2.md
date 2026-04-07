@@ -17,3 +17,5 @@
 7. Install ansible `sudo apt install ansible sshpass python3-paramiko`
 
 8. Create the directory /etc/sudoers.d/sys265 
+
+9. Add users lake and deployer
