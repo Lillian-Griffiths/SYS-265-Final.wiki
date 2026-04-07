@@ -5,7 +5,7 @@ System | OS | Description | IP | Hostname | Notes
 [[ FW1 ]] | PFSense | Firewall between SYS265-WAN and Group-LAN | 172.16.1.2 | fw01-lake | Notes
 [[ Docker ]] | Ubuntu | Docker Dockerized CMS | 172.16.1.5 | docker01-lake | Notes
 [[ DHCP1 ]], [[ DHCP2 ]] | RockyOS | Description | 172.16.1.10;11 | dhcp01;02-lake | Redundant DHCP  Controlled by Ansible via SSH/RSA Keys
-[[ DC1 ]], [[ DC2 ]] | Server 2019 Core | Description | 172.16.1.12;13 | ad01;02-lake | Redundant ADDS and DNS Services
+[[ DC1 ]], [[ DC2 ]] | Server 2019 Core | Description | 172.16.1.12;13 | dc01;02-lake | Redundant ADDS and DNS Services
 [[ MGMT1 ]] | Server 2019 GUI | Description | 172.16.1.14 | mgmt01-lake | Notes
 [W1](https://github.com/Lillian-Griffiths/SYS-265-Final/wiki/W2),[[ W2 ]] | Windows 10 | Description | 172.16.1.100;101 | wks01;02-lake | DHCP Client Domain Joined .100-.150
 [[ MGMT2 ]] | Ubuntu | Description | 172.16.1.15 | mgmt02-lake | Ansible/Network Management
