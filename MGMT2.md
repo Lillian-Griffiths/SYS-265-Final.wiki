@@ -7,4 +7,6 @@
 3. Run `sudo netplan apply` 
 > If you have permission issues run `sudo chmod 600 /etc/netplan/00-installer-config.yaml`
 
-4. 
+4. To change the hostname `sudo nano /etc/hostname` confirm with sudo hostname
+
+5. Run `sudo nano /etc/cloud/cloud.cfg` and change the preserve_hostname setting to true.
