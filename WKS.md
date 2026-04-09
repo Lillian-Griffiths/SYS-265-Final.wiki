@@ -34,8 +34,8 @@ Choose either workstation to complete this on
 
 ### Prerequisites
 
-- FW01 set up
-- Domain available
+- FW01 set up (FW01 M1)
+- Domain available (DC01 M1)
 
 <br>
 
@@ -57,7 +57,7 @@ Choose either workstation to complete this on
 IP address: 172.16.1.10x  
 Subnet mask: 255.255.255.0  
 Gateway: 172.16.1.2  
-Preferred DNS: 172.16.1.2  
+Preferred DNS: 172.16.1.5  
 ```
 6. Click save, and you should now have connectivity
 7. Go to System > About > Device Specifications > Domain or workgroup > Computer name > Change
