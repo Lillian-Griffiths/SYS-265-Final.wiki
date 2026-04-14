@@ -8,3 +8,5 @@ IP: 172.16.1.5
 
 3. sudo chmod 800 /etc/netplan/00-installer-config.yaml
 4. sudo netplan apply
+sudo adduser lake-monster
+sudo adduser lake-monster sudo
