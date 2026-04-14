@@ -4,7 +4,7 @@ IP: 172.16.1.5
 
 2: edit:
 
-<img width="271" height="267" alt="{705927E8-CCD5-4D27-AB5B-0FD4062A00E2}" src="https://github.com/user-attachments/assets/7fde4e1d-247d-40aa-8441-61862fd1d0c7" />
+<img width="240" height="278" alt="{481B77D7-50D3-4734-94B8-7C2FF6A3ADD8}" src="https://github.com/user-attachments/assets/22ff5627-918a-4b3b-a733-a09436ffa205" />
 
-3. 
+3. sudo chmod 800 /etc/netplan/00-installer-config.yaml
 4. sudo netplan apply
