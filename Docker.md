@@ -32,4 +32,6 @@ Following this site I installed docker:[Docker](https://www.digitalocean.com/com
 
 `sudo usermod lake-monster -aG docker`
 
-`sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`, and then set the permissions using `command sudo chmod +x /usr/local/bin/docker-compose`
+`sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`, and then set the permissions using `sudo chmod +x /usr/local/bin/docker-compose`
+
+`docker run -it archlinux /bin/uname -a`
