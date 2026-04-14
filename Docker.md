@@ -19,12 +19,10 @@ Following this site I installed docker:[Docker](https://www.digitalocean.com/com
 > 
 > sudo apt install apt-transport-https ca-certificates curl software-properties-common
 > 
-
 > curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add 
 > 
 > 
 > sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
-
 > 
 > sudo apt install docker-ce
 > 
@@ -32,5 +30,6 @@ Following this site I installed docker:[Docker](https://www.digitalocean.com/com
 
 <img width="743" height="193" alt="{3C083024-01D2-4250-83F6-2D95810A6946}" src="https://github.com/user-attachments/assets/56b127aa-f35a-4c4c-8fcf-41c81bdd1605" />
 
-After I was able to run docker!
+`sudo usermod lake-monster -aG docker`
+
 `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`, and then set the permissions using `command sudo chmod +x /usr/local/bin/docker-compose`
