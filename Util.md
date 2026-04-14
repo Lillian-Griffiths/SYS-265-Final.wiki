@@ -41,3 +41,6 @@ version: 2
 ## Forward Variables
 
 Util IP: 172.16.1.18
+
+## AD Group Sudo configuration
+To allow a certain AD group to elevate to root via sudo, use `sudo visudo` to add the following line to the sudoers list: `%linux-admins@lake.local ALL=(ALL) ALL`
