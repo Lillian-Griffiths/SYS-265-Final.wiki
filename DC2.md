@@ -1,7 +1,7 @@
 # DC02
 
 ## Initial Configuration
-To set the hostname to DC01-lake, select option 2 in SConfig, and enter the new hostname.
+To set the hostname to DC02-lake, select option 2 in SConfig, and enter the new hostname.
 <img width="646" height="120" alt="image" src="https://github.com/user-attachments/assets/fc859f93-f44e-4843-a214-308142e5b062" />
 
 ## Network Configuration:
