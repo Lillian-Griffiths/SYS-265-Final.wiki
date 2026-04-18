@@ -44,3 +44,9 @@ Util IP: 172.16.1.18
 
 ## AD Group Sudo configuration
 To allow a certain AD group to elevate to root via sudo, use `sudo visudo` to add the following line to the sudoers list: `%linux-admins@lake.local ALL=(ALL) ALL`
+
+## Ansible passwordless authentication
+1. `sudo apt install ansible`
+2. `nano /etc/sudoers.d/sys265`
+<img width="716" height="137" alt="image" src="https://github.com/user-attachments/assets/b12ad342-f038-460c-85e6-0cb4b3aa689e" />
+
