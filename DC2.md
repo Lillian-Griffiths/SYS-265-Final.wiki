@@ -32,3 +32,11 @@ These commands create the domain and make DC1 the domain controller. DC2 can the
 Next, MGMT01 is added to the domain and used to configure DC2 via the Server Manager GUI. Via MGMT01, install the ADDS feature on DC02, and then select the option to promote it to domain controller in an existing domain.  
 
 Once promotion completes and the data is replicated from DC1, redundant ADDS and DNS services are active, and other hosts can be added to the domain.
+
+
+## Ansible Authentication
+To allow Ansible SSH access, run the following commands in powershell:
+<img width="754" height="18" alt="image" src="https://github.com/user-attachments/assets/5ca665eb-de69-402c-9bfb-502b86e95b19" />
+<img width="316" height="18" alt="image" src="https://github.com/user-attachments/assets/4d017d21-324a-4b2f-ba3c-c0af523a56c8" />  
+<img width="485" height="17" alt="image" src="https://github.com/user-attachments/assets/aab562bf-87a6-49dc-b848-172c5728f8a8" />
+<img width="1262" height="38" alt="image" src="https://github.com/user-attachments/assets/5aa482fa-d12a-436a-8c40-823c8b6f668a" />
