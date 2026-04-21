@@ -53,6 +53,16 @@ To allow Ansible SSH access, run the following commands in powershell:
 
 -  
 
+Open Group Policy Management
+Go to Forest: lake.local > Domains > lake.local > Right-Click > Create a GPO in this domain, and Link it here...
+Name it WKS and hit Ok
+Click the new OU
+Scroll to Security Filtering and hit Add...
+Enter WKS01-Lake and hit Check Names then Ok
+Do the same for WKS02
+Now right-click WKS and hit Edit
+
+
 Open File Explorer
 Create a folder called "Shared"
 Right click Shared > Properties > Sharing > Share > Drop Down > Find People
