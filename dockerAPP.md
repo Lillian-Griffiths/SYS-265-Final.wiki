@@ -1,4 +1,5 @@
 LIBRE office
+
 Following this site I installed docker:[Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
 
 > 
@@ -23,7 +24,12 @@ Following this site I installed docker:[Docker](https://www.digitalocean.com/com
 
 `docker run -d -P docker/getting-started`
 
-Following this [source](https://ralph.blog.imixs.com/2021/05/07/libreoffice-online-how-to-integrate/) I installed LIBREoffice using docker compose
+Following this [source](https://ralph.blog.imixs.com/2021/05/07/libreoffice-online-how-to-integrate/) I installed LIBREoffice using docker compose (linked)
+
+The compose was edited using sudo docker-compose.yaml
+
+After docker compose up
+
 
 After a successful install I was able to open the webpage 
 <img width="802" height="206" alt="image" src="https://github.com/user-attachments/assets/3d2e49a6-982d-470f-a9be-e3dd73f7015a" />
