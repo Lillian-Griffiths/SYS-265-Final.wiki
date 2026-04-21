@@ -61,6 +61,17 @@ Scroll to Security Filtering and hit Add...
 Enter WKS01-Lake and hit Check Names then Ok
 Do the same for WKS02
 Now right-click WKS and hit Edit
+Computer Figuration > Policies > Administrative Templates... > Network > Network Connections > Domain Profile > WD Firewall: Allow inbound RD
+Hit Edit
+Set to enabled and put '*' into the entry
+Apply > Ok
+Computer Configuration > Policies > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections > Allow users to
+Hit edit
+Set to enabled
+Apply > Ok
+On WKS01 and 02
+gpupdate /force
+restart /r /t 0
 
 
 Open File Explorer
