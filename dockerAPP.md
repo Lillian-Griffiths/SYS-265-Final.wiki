@@ -34,5 +34,5 @@ After docker compose up
 After a successful install I was able to open the webpage 
 <img width="802" height="206" alt="image" src="https://github.com/user-attachments/assets/3d2e49a6-982d-470f-a9be-e3dd73f7015a" />
 
-<img width="161" height="38" alt="image" src="https://github.com/user-attachments/assets/460a334c-c05f-4904-9283-be5f4fc04013" />
+
 
