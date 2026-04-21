@@ -48,3 +48,28 @@ To allow Ansible SSH access, run the following commands in powershell:
 <img width="316" height="18" alt="image" src="https://github.com/user-attachments/assets/4d017d21-324a-4b2f-ba3c-c0af523a56c8" />  
 <img width="485" height="17" alt="image" src="https://github.com/user-attachments/assets/aab562bf-87a6-49dc-b848-172c5728f8a8" />
 <img width="1262" height="38" alt="image" src="https://github.com/user-attachments/assets/5aa482fa-d12a-436a-8c40-823c8b6f668a" />
+
+-  
+
+-  
+
+Open File Explorer
+Create a folder called "Shared"
+Right click Shared > Properties > Sharing > Share > Drop Down > Find People
+Enter "Domain Users"
+Hit Check Names
+Apply > Ok > Share > Apply > Close
+Open a Browser
+Search for Windows Wallpaper
+Save it
+Move it to Documents\Shared
+Open Group Policy Management
+Go to Forest: lake.local > Domains > lake.local > Right click WKS > Edit
+Go to User Configuration > Policies > Administrative Templates > Desktop > Desktop > Desktop Wallpaper > Edit policy setting
+Click Enabled
+Enter the file location in the shared drive to Name
+Hit Apply
+Open W01
+Open the terminal
+Run gpupdate /force
+Restart
