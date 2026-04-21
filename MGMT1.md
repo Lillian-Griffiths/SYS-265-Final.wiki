@@ -94,3 +94,8 @@ Open W01
 Open the terminal
 Run gpupdate /force
 Restart
+
+Add Roles or Features
+Server Roles > File and Storage Services > File and iSCSI Services > DFS Namespaces
+Check the box to install the management tools
+Open DFS Manager
