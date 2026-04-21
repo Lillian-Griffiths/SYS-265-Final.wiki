@@ -42,3 +42,5 @@ Following this site I installed docker:[Docker](https://www.digitalocean.com/com
 1. `sudo apt install ansible`
 2. `nano /etc/sudoers.d/sys265`
 <img width="716" height="137" alt="image" src="https://github.com/user-attachments/assets/b12ad342-f038-460c-85e6-0cb4b3aa689e" />
+<img width="1348" height="443" alt="image" src="https://github.com/user-attachments/assets/d164e3fa-d6e3-4680-bf05-b97ff1d02678" />
+
