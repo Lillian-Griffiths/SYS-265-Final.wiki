@@ -27,6 +27,7 @@ Following this site  install docker:[Docker](https://www.digitalocean.com/commun
 Following this [source](https://ralph.blog.imixs.com/2021/05/07/libreoffice-online-how-to-integrate/) install LIBREoffice via collabracode using docker compose ([file](https://github.com/Lillian-Griffiths/SYS-265-Final/blob/main/docker-compose.yaml))
 
 The compose was edited using sudo docker-compose.yaml
+
 <img width="293" height="258" alt="image" src="https://github.com/user-attachments/assets/c2744510-e9f9-4449-84f0-0985c89d5ec0" />
 
 
@@ -34,6 +35,7 @@ After docker compose up
 
 
 After a successful install open the webpage 
+
 <img width="802" height="206" alt="image" src="https://github.com/user-attachments/assets/3d2e49a6-982d-470f-a9be-e3dd73f7015a" />
 
 
