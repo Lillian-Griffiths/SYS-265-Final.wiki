@@ -11,7 +11,7 @@ Requirement | Description | Test
 | 6. | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [[ Linux Admin Group Test ]] | 
 | 7. | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | [[ dockerAPP Test]] |
 | 8. | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [[ WKS Remote Desktop Test ]] | 
-| 9. | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [[ 1 ]] | 
+| 9. | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [[ Wallpaper Test ]] | 
 | 10. | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [[ 1 ]] | 
 | 11. | Use Ansible to install an apt-package. | [[ apt Package Test ]] | 
 | 12. | Use Ansible to install a yum package. | [[ Nala Package Test ]] | 
