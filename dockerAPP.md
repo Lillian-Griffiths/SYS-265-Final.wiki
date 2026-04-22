@@ -28,7 +28,7 @@ Following this [source](https://ralph.blog.imixs.com/2021/05/07/libreoffice-onli
 
 The compose was edited using sudo docker-compose.yaml
 
-<img width="293" height="258" alt="image" src="https://github.com/user-attachments/assets/c2744510-e9f9-4449-84f0-0985c89d5ec0" />
+<img width="321" height="256" alt="image" src="https://github.com/user-attachments/assets/3b4aa42e-753b-44e1-9396-dd07b4eb497f" />
 
 
 After docker compose up
