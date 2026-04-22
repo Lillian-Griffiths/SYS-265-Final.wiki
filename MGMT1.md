@@ -56,61 +56,61 @@ To allow Ansible SSH access, run the following commands in powershell:
 
 -  
 
-Open Group Policy Management
-Go to Forest: lake.local > Domains > lake.local > Right-Click > Create a GPO in this domain, and Link it here...
-Name it WKS and hit Ok
-Click the new OU
-Scroll to Security Filtering and hit Add...
-Enter WKS01-Lake and hit Check Names then Ok
-Do the same for WKS02
-Now right-click WKS and hit Edit
-Computer Figuration > Policies > Administrative Templates... > Network > Network Connections > Domain Profile > WD Firewall: Allow inbound RD
-Hit Edit
-Set to enabled and put '*' into the entry
-Apply > Ok
-Computer Configuration > Policies > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections > Allow users to
-Hit edit
-Set to enabled
-Apply > Ok
-On WKS01 and 02
-gpupdate /force
-restart /r /t 0
+Open Group Policy Management. 
+Go to Forest: lake.local > Domains > lake.local > Right-Click > Create a GPO in this domain, and Link it here...  
+Name it WKS and hit Ok  
+Click the new OU  
+Scroll to Security Filtering and hit Add...  
+Enter WKS01-Lake and hit Check Names then Ok  
+Do the same for WKS02  
+Now right-click WKS and hit Edit  
+Computer Figuration > Policies > Administrative Templates... > Network > Network Connections > Domain Profile > WD Firewall: Allow inbound RD  
+Hit Edit  
+Set to enabled and put '*' into the entry  
+Apply > Ok  
+Computer Configuration > Policies > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections > Allow users to  
+Hit edit  
+Set to enabled  
+Apply > Ok  
+On WKS01 and 02  
+gpupdate /force  
+restart /r /t 0  
 
 
-Open File Explorer
-Create a folder called "Shared"
-Right click Shared > Properties > Sharing > Share > Drop Down > Find People
-Enter "Domain Users"
-Hit Check Names
-Apply > Ok > Share > Apply > Close
-Open a Browser
-Search for Windows Wallpaper
-Save it
-Move it to Documents\Shared
-Open Group Policy Management
-Go to Forest: lake.local > Domains > lake.local > Right click WKS > Edit
-Go to User Configuration > Policies > Administrative Templates > Desktop > Desktop > Desktop Wallpaper > Edit policy setting
-Click Enabled
-Enter the file location in the shared drive to Name
-Hit Apply
-Open W01
-Open the terminal
-Run gpupdate /force
-Restart
+Open File Explorer  
+Create a folder called "Shared"  
+Right click Shared > Properties > Sharing > Share > Drop Down > Find People  
+Enter "Domain Users"  
+Hit Check Names  
+Apply > Ok > Share > Apply > Close  
+Open a Browser  
+Search for Windows Wallpaper  
+Save it  
+Move it to Documents\Shared  
+Open Group Policy Management   
+Go to Forest: lake.local > Domains > lake.local > Right click WKS > Edit  
+Go to User Configuration > Policies > Administrative Templates > Desktop > Desktop > Desktop Wallpaper > Edit policy setting  
+Click Enabled  
+Enter the file location in the shared drive to Name  
+Hit Apply  
+Open W01  
+Open the terminal  
+Run gpupdate /force  
+Restart  
 
-Add Roles or Features
-Server Roles > File and Storage Services > File and iSCSI Services > DFS Namespaces
-Check the box to install the management tools
-Open DFS Manager
-Right-click on Namespaces
-Hit new namespace
-Set the server to dfs01-lake
-Set the name to DFS
-Continue through and create the namespace
-Right-click on the new namespace
-Click New Folder
-Name it Profiles
-Go to Namespace Servers
-Right-click on the first entry
-Go to Properties > Share Permissions
-Edit permissions as desired for your setup
+Add Roles or Features  
+Server Roles > File and Storage Services > File and iSCSI Services > DFS Namespaces  
+Check the box to install the management tools  
+Open DFS Manager  
+Right-click on Namespaces  
+Hit new namespace  
+Set the server to dfs01-lake  
+Set the name to DFS  
+Continue through and create the namespace  
+Right-click on the new namespace  
+Click New Folder  
+Name it Profiles  
+Go to Namespace Servers  
+Right-click on the first entry  
+Go to Properties > Share Permissions  
+Edit permissions as desired for your setup  
