@@ -33,7 +33,7 @@ The compose was edited using sudo docker-compose.yaml
 After docker compose up
 
 
-After a successful install I was able to open the webpage 
+After a successful install open the webpage 
 <img width="802" height="206" alt="image" src="https://github.com/user-attachments/assets/3d2e49a6-982d-470f-a9be-e3dd73f7015a" />
 
 
