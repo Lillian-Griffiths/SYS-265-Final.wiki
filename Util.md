@@ -1,4 +1,4 @@
-# Util Configuration: Milestone 2
+# Util Configuration:
 
 ## Overview
 
