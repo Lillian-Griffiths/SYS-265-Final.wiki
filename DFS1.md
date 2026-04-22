@@ -4,7 +4,7 @@
 3. Join domain & change hostname when prompted
 1. Set network settings
 
-On Mgmt01
+On Mgmt01  
 Add Roles or Features  
 Server Roles > File and Storage Services > File and iSCSI Services > DFS Namespaces  
 Check the box to install the management tools  
