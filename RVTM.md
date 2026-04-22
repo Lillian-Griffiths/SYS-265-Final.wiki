@@ -15,7 +15,7 @@ Requirement | Description | Test
 | 10. | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [[ 1 ]] | 
 | 11. | Use Ansible to install an apt-package. | [[ apt Package Test ]] | 
 | 12. | Use Ansible to install a yum package. | [[ Nala Package Test ]] | 
-| 13. | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [[ 1 ]] | 
-| 14. | Use Ansible to add a new Windows domain user. | [[ 1 ]] | 
+| 13. | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [[ Linux User Test ]] | 
+| 14. | Use Ansible to add a new Windows domain user. | [[ Windows User Test ]] | 
 
 <body>
