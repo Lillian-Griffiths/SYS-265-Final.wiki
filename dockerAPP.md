@@ -1,6 +1,6 @@
 LIBRE office
 
-Following this site I installed docker:[Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+Following this site  install docker:[Docker](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
 
 > 
 > sudo apt install apt-transport-https ca-certificates curl software-properties-common
@@ -24,7 +24,7 @@ Following this site I installed docker:[Docker](https://www.digitalocean.com/com
 
 `docker run -d -P docker/getting-started`
 
-Following this [source](https://ralph.blog.imixs.com/2021/05/07/libreoffice-online-how-to-integrate/) I installed LIBREoffice using docker compose ([file](https://github.com/Lillian-Griffiths/SYS-265-Final/blob/main/docker-compose.yaml))
+Following this [source](https://ralph.blog.imixs.com/2021/05/07/libreoffice-online-how-to-integrate/) install LIBREoffice using docker compose ([file](https://github.com/Lillian-Griffiths/SYS-265-Final/blob/main/docker-compose.yaml))
 
 The compose was edited using sudo docker-compose.yaml
 <img width="293" height="258" alt="image" src="https://github.com/user-attachments/assets/c2744510-e9f9-4449-84f0-0985c89d5ec0" />
