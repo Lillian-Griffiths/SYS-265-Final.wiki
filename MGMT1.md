@@ -1,8 +1,11 @@
-# MGMT01
+# MGMT01 Configuration: Milestones
 
-Table of contents:
-1. [Initial Config](https://github.com/Lillian-Griffiths/SYS-265-Final/wiki/MGMT1/_edit#initial-configuration)
-2. [Server configuration](https://github.com/Lillian-Griffiths/SYS-265-Final/wiki/MGMT1/_edit#server-configuration0)
+### - [Milestone 1](#milestone-1)  
+### - [Milestone 2](#milestone-2)  
+### - [Milestone 3](#milestone-3) 
+
+<br>
+<br>
 
 ## Initial Configuration:
 The Network Configuration:
@@ -107,4 +110,7 @@ Continue through and create the namespace
 Right-click on the new namespace
 Click New Folder
 Name it Profiles
-Do the same for Home
+Go to Namespace Servers
+Right-click on the first entry
+Go to Properties > Share Permissions
+Edit permissions as desired for your setup
