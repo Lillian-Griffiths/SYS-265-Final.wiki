@@ -39,6 +39,7 @@ After a successful install open the webpage
 <img width="802" height="206" alt="image" src="https://github.com/user-attachments/assets/3d2e49a6-982d-470f-a9be-e3dd73f7015a" />
 
 There was a issue getting into the admin site 
+
 <img width="464" height="241" alt="image" src="https://github.com/user-attachments/assets/1f82dab6-d666-4035-bc51-5e7c5aff42a0" />
 
 
