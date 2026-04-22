@@ -5,7 +5,7 @@ Start by checking if docker is runniung succesffully with no errors `sudo system
 
 After installation check the webpage with http://hostIP address:port.
 
-To check all docker containers running do docker ps.
+To check all docker containers running do `docker ps`.
 
 LIBREOFFICE showing it's running after docker compose up 
 <img width="672" height="39" alt="image" src="https://github.com/user-attachments/assets/69a149a5-9fda-43e4-b61f-47c71d47b176" />
