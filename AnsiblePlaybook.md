@@ -19,7 +19,13 @@ Insure connectivity
 <img width="736" height="135" alt="image" src="https://github.com/user-attachments/assets/a9e2ff27-2c81-49e6-971e-cfca8aba506f" />
 
 Creating playbook
+
+Link to file: https://github.com/Lillian-Griffiths/SYS-265-Final/blob/main/deploy-util.yml
+
 1. nano deploy-util.yml
+> We decided to use Apache
+
+<img width="583" height="653" alt="image" src="https://github.com/user-attachments/assets/c10d24af-62e0-404a-8881-52f76c6fbe30" />
 
 
 
