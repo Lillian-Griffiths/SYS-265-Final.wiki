@@ -1,4 +1,4 @@
-# DC01 Configuration: Milestone 1
+# DC01 Configuration:
 
 ## Prerequisites
 
