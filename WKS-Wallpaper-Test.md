@@ -1,0 +1,1 @@
+Change the wallpaper stored at Mgmt01-lake C:\Users\Administrator.LAKE\Documents\Shared\wallpaper.png, then relog on either WKS and it should change to match.
