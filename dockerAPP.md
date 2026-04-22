@@ -33,6 +33,8 @@ The compose was edited using sudo docker-compose.yaml
 
 After docker compose up
 
+<img width="491" height="40" alt="image" src="https://github.com/user-attachments/assets/ae7c6f18-f9ae-42cd-9910-598a7a7e2041" />
+
 
 After a successful install open the webpage 
 
