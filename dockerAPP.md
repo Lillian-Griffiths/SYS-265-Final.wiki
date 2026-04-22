@@ -40,7 +40,7 @@ After a successful install open the webpage
 
 <img width="802" height="206" alt="image" src="https://github.com/user-attachments/assets/3d2e49a6-982d-470f-a9be-e3dd73f7015a" />
 
-
+To access the admin site I used: https://172.16.1.5:9980/loleaflet/dist/admin/admin.html
 
 <img width="903" height="477" alt="image" src="https://github.com/user-attachments/assets/e2576180-9085-4419-a6ad-becd3450887e" />
 
