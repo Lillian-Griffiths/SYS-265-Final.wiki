@@ -71,32 +71,7 @@ You should now be able to log in to domain accounts
 
 <br>
 
-### Forward Variables
+## DHCP Configuration
 
-WKS01 IP: 172.16.1.100  
-WKS02 IP: 172.16.1.101  
-
-<br>
-<br>
-
-# Milestone 2
-
-### Prerequisites
-
-- Milestone 1 complete
-- DHCP available
-
-<br>
-
-### Overview
-
-<br>
-
-### Steps
-
-<br>
-
-### Forward Variables
-
-<br>
-<br>
+1. Open the settings and go to Network & Internet > Ethernet > Edit
+2. Set it to DHCP
