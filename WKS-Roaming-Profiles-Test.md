@@ -1,0 +1,1 @@
+Sign into an account on eihter workstation, edit something, then log out and log in on the other to see if it changed.
