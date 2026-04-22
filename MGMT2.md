@@ -28,5 +28,5 @@
 <img width="629" height="151" alt="image" src="https://github.com/user-attachments/assets/cb6713e0-62b6-4590-84c1-76130d9c974f" />
 
 ## Playbook
-https://github.com/Lillian-Griffiths/SYS-265-Final/wiki/AnsiblePlaybook
+[[ AnsiblePlaybook ]]
 
