@@ -1,12 +1,4 @@
-# WKS Configuration: Milestones
 
-### - [Milestone 1](#milestone-1)  
-- [FW01 Substep](#milestone-1-fw01-substep)
-### - [Milestone 2](#milestone-2)  
-### - [Milestone 3](#milestone-3) 
-
-<br>
-<br>
 
 ## Milestone 1: FW01 Substep
 This is intended to be completed as the second half of the FW01 Milestone 1 setup
