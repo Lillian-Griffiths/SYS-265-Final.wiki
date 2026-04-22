@@ -5,7 +5,7 @@ Create a key
 
 2. ssh-copy-id deployer@util-lake
 
-3. # Test passwordless SSH
+3. Test passwordless SSH
 ssh user@util
 
 Create a project directory
