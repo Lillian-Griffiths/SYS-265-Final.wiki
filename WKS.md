@@ -22,7 +22,7 @@ Choose either workstation to complete this on
 <br>
 <br>
 
-# Milestone 1
+# Configuration
 
 ### Prerequisites
 
